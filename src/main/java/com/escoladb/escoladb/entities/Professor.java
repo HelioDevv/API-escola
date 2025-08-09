@@ -58,6 +58,9 @@ public class Professor implements Serializable{
 	}
 
 	public Set<Curso> getCursos() {return cursos;}
+	
+	
+	public void setCursos(Set<Curso> cursos) {this.cursos = cursos;}
 
 	@Override
 	public int hashCode() {
